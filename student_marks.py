@@ -1,6 +1,6 @@
 import sys
 
-name = input("Enter student Name:")
+print("Enter student Name:")
 print("Enter student Marks:")
 
 M1 = int(sys.argv[1])
@@ -12,7 +12,7 @@ M5 = int(sys.argv[5])
 total = M1 + M2 + M3 + M4 + M5
 percentage = total / 500 * 100
 
-print("Student Name:", name)
+print("Student Name:")
 
 if M1 >= 35 and M2 >= 35 and M3 >= 35 and M4 >= 35 and M5 >= 35:
     print("PASS")
